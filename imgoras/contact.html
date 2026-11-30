@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Contact Us"><title>Contact Us | IMGORAS</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=DM+Sans:wght@400;500;700&display=swap"><style>
+:root{--paper:#f1f4f9;--ink:#0d1624;--mute:#5d6b82;--line:#dde3ec;--card:#fff;--cob:#2b49ff;--cobl:#e6eaff;--coral:#e5432e;--mint:#d3f3e4;--mintink:#0b5a40;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0c121c;--ink:#e8edf6;--mute:#93a0b6;--line:#243044;--card:#141c2a;--cob:#7f93ff;--cobl:#1d2750;--coral:#ff7a66;--mint:#12342a;--mintink:#8be3bf}}
+:root[data-theme=dark]{--paper:#0c121c;--ink:#e8edf6;--mute:#93a0b6;--line:#243044;--card:#141c2a;--cob:#7f93ff;--cobl:#1d2750;--coral:#ff7a66;--mint:#12342a;--mintink:#8be3bf}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'DM Sans',system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Bricolage Grotesque','DM Sans',system-ui,sans-serif;letter-spacing:-.03em;margin:0}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--cob);outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding:0 22px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-size:24px;font-weight:800;text-decoration:none;display:flex;align-items:center;gap:9px}
+.mark{width:22px;height:22px;border:3px solid var(--cob);border-radius:5px;position:relative}.mark:after{content:"";position:absolute;inset:4px;background:var(--coral);border-radius:50%}
+.nav nav{display:flex;gap:22px;font-weight:500;color:var(--mute)}.nav nav a{text-decoration:none}.nav nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:44px 0 56px}
+.hero h1{font-size:clamp(38px,5.4vw,66px);line-height:1.02;font-weight:800}
+.hero p{font-size:18px;color:var(--mute);max-width:520px;margin:18px 0 26px}
+.search{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:6px 6px 6px 16px;max-width:520px}
+.search:focus-within{border-color:var(--cob)}.search input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:inherit;padding:10px 0;outline:0}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.quick button,.chip{border:1.5px solid var(--line);background:transparent;border-radius:99px;padding:6px 14px;font-size:14px;font-weight:500}
+.quick button:hover{border-color:var(--cob);color:var(--cob)}
+.finder{position:relative;aspect-ratio:4/3.2;border-radius:6px;background:var(--card);display:grid;place-items:center;text-align:center;padding:30px;cursor:pointer;
+background-image:linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob)),linear-gradient(var(--cob),var(--cob));
+background-size:34px 3px,3px 34px,34px 3px,3px 34px,34px 3px,3px 34px,34px 3px,3px 34px;background-position:left top,left top,right top,right top,left bottom,left bottom,right bottom,right bottom;background-repeat:no-repeat}
+.finder.over{background-color:var(--cobl)}.finder b{font:800 26px 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;display:block}
+.finder span{color:var(--mute);font-size:14px;display:block;margin:6px 0 16px}.finder:before{content:"";position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-70px 0 0 -11px;background:linear-gradient(var(--coral),var(--coral)) center/100% 3px no-repeat,linear-gradient(var(--coral),var(--coral)) center/3px 100% no-repeat}
+.btn{background:var(--cob);color:#fff;border:0;border-radius:11px;padding:11px 20px;font-weight:700}[data-theme=dark] .btn{color:#0c121c}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{color:#0c121c}}
+.btn:hover{filter:brightness(1.1)}
+.layout{display:grid;grid-template-columns:210px 1fr;gap:34px;padding-bottom:56px}
+.side{position:sticky;top:16px;align-self:start}.side h2{font-size:15px;color:var(--mute);font-weight:600;letter-spacing:0;margin-bottom:10px}
+.side button{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;padding:9px 12px;border-radius:10px;font-weight:500;color:var(--mute)}
+.side button:hover{background:var(--cobl)}.side button.on{background:var(--ink);color:var(--paper)}.side small{opacity:.7}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.tool{display:flex;gap:14px;align-items:flex-start;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px}
+.tool:hover{border-color:var(--cob)}.tool .t{flex:none;width:46px;height:46px;border-radius:12px;background:var(--cobl);display:grid;place-items:center;font-size:22px}
+.tool strong{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:17px;letter-spacing:-.01em;line-height:1.25}.tool p{margin:3px 0 0;color:var(--mute);font-size:14px;line-height:1.45}
+.pill{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--mint);color:var(--mintink)}.pill.api{background:transparent;border:1.5px solid var(--coral);color:var(--coral)}
+.topline{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px}.topline h2{font-size:30px}.muted{color:var(--mute)}
+.band{background:var(--mint);color:var(--mintink);border-radius:20px;padding:34px;margin-bottom:56px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.band h2{font-size:28px;line-height:1.1}.band p{margin:0}
+footer{border-top:1.5px solid var(--line);padding:30px 0 40px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.foot nav{display:flex;gap:20px;flex-wrap:wrap}.foot a{text-decoration:none;color:var(--mute)}.foot a:hover{color:var(--ink)}
+.ov{position:fixed;inset:0;background:#050b1580;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}.ov.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(520px,100%);background:var(--paper);z-index:21;transform:translateX(102%);transition:transform .28s cubic-bezier(.2,.8,.2,1);overflow:auto;padding:26px 24px calc(30px + env(safe-area-inset-bottom,0px));box-shadow:-20px 0 50px #0003}
+.drawer.show{transform:none}.dh{display:flex;justify-content:space-between;gap:14px;align-items:start}.dh h2{font-size:28px;line-height:1.1}
+.x{border:1.5px solid var(--line);background:var(--card);width:38px;height:38px;border-radius:50%;flex:none}
+.drop{display:block;border:2px dashed var(--line);background:var(--card);border-radius:14px;text-align:center;padding:26px 16px;margin:20px 0 6px;cursor:pointer}.drop:hover{border-color:var(--cob)}.drop input{display:none}
+.preview{display:none;max-width:100%;max-height:220px;margin:14px auto;border-radius:8px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.controls label{display:flex;flex-direction:column;font-size:13px;font-weight:600;color:var(--mute);gap:5px}
+.controls input,.controls select{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:9px 11px;border-radius:9px;font:inherit;width:150px}
+.result{display:none;background:var(--card);border:1.5px solid var(--line);padding:13px 15px;border-radius:12px;margin-top:14px;white-space:pre-wrap}
+.notice{background:var(--card);border:1.5px solid var(--coral);border-radius:12px;padding:15px;margin-top:18px}
+.kv{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1.5px solid var(--line)}.kv:last-child{border:0}.kv span{color:var(--mute)}.kv b{text-align:right}.kv:first-child b{font:800 24px 'Bricolage Grotesque',sans-serif;color:var(--cob)}
+.doc{max-width:720px;margin:50px auto;padding:0 22px}.upd{color:var(--mute);font-size:14px;margin:0 0 22px}
+.prose h2{font-size:22px;margin:30px 0 8px}.prose p,.prose li{color:var(--mute)}.prose li{margin:5px 0}.prose a{color:var(--cob)}.prose strong{color:var(--ink)}
+.cbox{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}.cbox .mail{font:800 24px 'Bricolage Grotesque',sans-serif;text-decoration:none;word-break:break-all}
+.cform{display:grid;gap:12px}.cform input,.cform textarea{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:11px 13px;border-radius:10px;font:inherit;width:100%}.cform textarea{min-height:130px}.cform .btn{justify-self:start}.doc h1{font-size:46px;margin-bottom:14px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:30px}.layout{grid-template-columns:1fr}.side{position:static;display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}.side h2{display:none}.side button{width:auto;white-space:nowrap;gap:8px;border:1.5px solid var(--line)}.nav nav{display:none}.band{grid-template-columns:1fr}}
+@media(max-width:620px){.list{grid-template-columns:1fr}.finder{aspect-ratio:auto;min-height:260px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body><header class="wrap nav"><a class="logo" href="index.html"><span class="mark"></span>imgoras</a><nav><a href="index.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></header><main class="doc"><h1>Contact Us</h1><p class="upd">Last updated: 30 November 2026</p><div class="prose"><p>We are happy to hear from you. Whether you found a bug, need help with a tool, want to suggest a new one, or have a business or privacy request, send us a message.</p>
+<div class="cbox"><span class="muted">Email us at</span><br><a class="mail" href="mailto:imgoras.com@gmail.com">imgoras.com@gmail.com</a><p style="margin:8px 0 0">We read every message and usually reply within 2 to 3 business days.</p></div>
+<h2>Send a message</h2><p>This form opens your email app with the message ready to send.</p>
+<form class="cform" onsubmit="location.href='mailto:imgoras.com@gmail.com?subject='+encodeURIComponent(this.sj.value)+'&body='+encodeURIComponent(this.ms.value+'\n\nFrom: '+this.nm.value);return false"><input name="nm" placeholder="Your name" required aria-label="Your name"><input name="sj" placeholder="Subject" required aria-label="Subject"><textarea name="ms" placeholder="Your message" required aria-label="Your message"></textarea><button class="btn" type="submit">Open email</button></form>
+<h2>What to include</h2><ul><li>For a bug: the tool name, your browser and device, and what went wrong.</li><li>For a privacy request: the words “Privacy request” in the subject line.</li><li>For advertising or partnerships: a short description of your offer.</li></ul></div></main><footer><div class="wrap foot"><small class="muted">© IMGORAS. All your image tools in one place.</small><nav><a href="about.html" data-p="about">About Us</a><a href="contact.html" data-p="contact">Contact Us</a><a href="privacy.html" data-p="privacy">Privacy Policy</a><a href="terms.html" data-p="terms">Terms & Conditions</a><a href="disclaimer.html" data-p="disclaimer">Disclaimer</a></nav></div></footer></body></html>
